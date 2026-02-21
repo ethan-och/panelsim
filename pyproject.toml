@@ -1,0 +1,24 @@
+[project]
+name = "panelsim"
+version = "0.1.1"
+description = "RGB LED matrix emulator library for live simulation and playback"
+authors = [{ name = "Ethan Och", email = "ethan@ethanoch.com" }]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.23",
+    "pillow>=10.0",
+    "imageio>=2.31",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.2",
+]
+
+[build-system]
+requires = ["setuptools>=65", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
